@@ -2,7 +2,7 @@
     {
         "id": "fortum",
         "name": "Fortum",
-        "paslagOerePerKWh": 3.9,
+        "paslagOerePerKWh": 9.4,
         "monthlyFeeSEK": 69.0,
         "vatRate": 0.25,
         "brandColor": "#00B04F",
@@ -24,7 +24,7 @@
     {
         "id": "eon",
         "name": "E.ON",
-        "paslagOerePerKWh": 7.92,
+        "paslagOerePerKWh": 8.5,
         "monthlyFeeSEK": 69.0,
         "vatRate": 0.25,
         "brandColor": "#E80033",
