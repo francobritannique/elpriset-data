@@ -222,13 +222,13 @@
   {
     "id": "dk-norlys",
     "name": "Norlys",
-    "paslagOerePerKWh": 7.2,
+    "paslagOerePerKWh": 7.76,
     "monthlyFeeSEK": 29,
     "vatRate": 0.25,
     "brandColor": "#003D7D",
-    "lastUpdated": "2026-07",
+    "lastUpdated": "2026-12",
     "market": "DK",
-    "source": "stromligning.dk"
+    "source": "norlys.dk"
   },
   {
     "id": "dk-andel",
@@ -292,9 +292,9 @@
     "monthlyFeeSEK": 49,
     "vatRate": 0.25,
     "brandColor": "#0072BC",
-    "lastUpdated": "2026-07",
+    "lastUpdated": "2026-12",
     "market": "DK",
-    "source": "stromligning.dk"
+    "source": "jyskenergi.dk"
   },
   {
     "id": "dk-modstrom",
@@ -347,7 +347,7 @@
     "monthlyFeeSEK": 4.96,
     "vatRate": 0.255,
     "brandColor": "#009FE3",
-    "lastUpdated": "2026-07",
+    "lastUpdated": "2026-12",
     "market": "FI",
     "source": "helen.fi"
   },

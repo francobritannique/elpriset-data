@@ -735,7 +735,7 @@
         "monthlyFeeSEK": 29.0,
         "vatRate": 0.25,
         "brandColor": "#003D7D",
-        "lastUpdated": "2026-10",
+        "lastUpdated": "2026-12",
         "market": "DK",
         "source": "norlys.dk"
     },
@@ -801,7 +801,7 @@
         "monthlyFeeSEK": 49.0,
         "vatRate": 0.25,
         "brandColor": "#0072BC",
-        "lastUpdated": "2026-10",
+        "lastUpdated": "2026-12",
         "market": "DK",
         "source": "jyskenergi.dk"
     },
@@ -867,9 +867,9 @@
         "monthlyFeeSEK": 29.0,
         "vatRate": 0.25,
         "brandColor": "#8DC63F",
-        "lastUpdated": "2026-10",
+        "lastUpdated": "2026-12",
         "market": "DK",
-        "source": "Elpris.dk"
+        "source": "go-energi.dk"
     },
     {
         "id": "dk-samstrom",
@@ -999,7 +999,7 @@
         "monthlyFeeSEK": 4.96,
         "vatRate": 0.255,
         "brandColor": "#009FE3",
-        "lastUpdated": "2026-10",
+        "lastUpdated": "2026-12",
         "market": "FI",
         "source": "helen.fi"
     },
@@ -1061,11 +1061,11 @@
     {
         "id": "fi-greenely",
         "name": "Greenely",
-        "paslagOerePerKWh": 0.39,
+        "paslagOerePerKWh": 0.789,
         "monthlyFeeSEK": 5.99,
         "vatRate": 0.255,
         "brandColor": "#00A86B",
-        "lastUpdated": "2026-10",
+        "lastUpdated": "2026-12",
         "market": "FI",
         "source": "greenely.com"
     },
@@ -1073,23 +1073,23 @@
         "id": "fi-hehku",
         "name": "Hehku Energia",
         "paslagOerePerKWh": 0.789,
-        "monthlyFeeSEK": 4.9,
+        "monthlyFeeSEK": 5.9,
         "vatRate": 0.255,
         "brandColor": "#FF6A13",
-        "lastUpdated": "2026-11",
+        "lastUpdated": "2026-12",
         "market": "FI",
-        "source": "Sähkönhinta.fi"
+        "source": "hehkuenergia.fi"
     },
     {
         "id": "fi-cheapenergy",
         "name": "Cheap Energy",
-        "paslagOerePerKWh": 0.255,
-        "monthlyFeeSEK": 4.45,
+        "paslagOerePerKWh": 0.622,
+        "monthlyFeeSEK": 4.9,
         "vatRate": 0.255,
         "brandColor": "#E6007E",
-        "lastUpdated": "2026-10",
+        "lastUpdated": "2026-12",
         "market": "FI",
-        "source": "Sähkönhinta.fi"
+        "source": "cheapenergy.fi"
     },
     {
         "id": "fi-vihreaalyenergia",
@@ -1164,9 +1164,9 @@
         "monthlyFeeSEK": 2.53,
         "vatRate": 0.255,
         "brandColor": "#005AA0",
-        "lastUpdated": "2026-10",
+        "lastUpdated": "2026-12",
         "market": "FI",
-        "source": "Sähkönhinta.fi"
+        "source": "kokkolanenergia.fi"
     },
     {
         "id": "fi-imatranseudunsahko",
@@ -1227,12 +1227,12 @@
         "id": "fi-koillissatakunnansahko",
         "name": "Koillis-Satakunnan Sähkö",
         "paslagOerePerKWh": 0.351,
-        "monthlyFeeSEK": 4.52,
+        "monthlyFeeSEK": 4.96,
         "vatRate": 0.255,
         "brandColor": "#0072BB",
-        "lastUpdated": "2026-10",
+        "lastUpdated": "2026-12",
         "market": "FI",
-        "source": "Sähkönhinta.fi"
+        "source": "ksat.fi"
     },
     {
         "id": "fi-omavoima",
